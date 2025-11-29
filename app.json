@@ -1,0 +1,49 @@
+{
+  "name": "CodePurple",
+  "displayName": "CodePurple",
+  "version": "1.0.0",
+  "entryFile": "App.js",
+  "expo": {
+    "name": "CodePurple",
+    "slug": "CodePurple",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.codepurple.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "This app needs access to your location to provide safety routing and alerts.",
+        "NSMicrophoneUsageDescription": "This app uses microphone to record audio during SOS alerts.",
+        "UIBackgroundModes": [
+          "location",
+          "audio",
+          "fetch"
+        ]
+      }
+    },
+    "android": {
+      "package": "com.codepurple.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "RECORD_AUDIO",
+        "VIBRATE",
+        "FOREGROUND_SERVICE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
