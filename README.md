@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CodePurple
 
 CodePurple is a comprehensive safety mobile application designed to empower users with silent SOS alerting, trusted contacts management, safe routing, evidence storage, community support, AI-powered text safety analysis, and discreet Quick Exit disguises.
@@ -37,3 +38,6 @@ CodePurple is a comprehensive safety mobile application designed to empower user
 
 1. **Clone the repository**
 
+=======
+# Code-Purple
+>>>>>>> c854263f19b9070422dab50746e3fa5f9ba55089
